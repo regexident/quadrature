@@ -76,8 +76,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
         with:
           toolchain: nightly
-      - uses: taiki-e/install-action@c6309adf3e5f90048baf1689eb4b53df55f87955 # cargo-hack
-      - uses: taiki-e/install-action@b5c987ad55d103138afcb7decc2f44e2405974f2 # cargo-minimal-versions
+      - uses: taiki-e/install-action@00a8fdab4d2df2a020b42136bbc6bf0e72bbd095 # cargo-hack
+      - uses: taiki-e/install-action@632399de0d34dd908cd9588be2be3cabc022e183 # cargo-minimal-versions
       - name: minimal-versions check
         run: cargo minimal-versions check --workspace --all-features --ignore-private -v
       - name: minimal-versions build
@@ -94,5 +94,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
         with:
           toolchain: nightly
-      - uses: taiki-e/install-action@c6309adf3e5f90048baf1689eb4b53df55f87955 # cargo-hack
+      - uses: taiki-e/install-action@00a8fdab4d2df2a020b42136bbc6bf0e72bbd095 # cargo-hack
       - run: cargo hack check --rust-version --workspace --all-targets --ignore-private
